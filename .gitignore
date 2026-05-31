@@ -1,0 +1,13 @@
+# Django
+*.pyc
+__pycache__/
+*.pyo
+.env
+db.sqlite3
+media/
+.DS_Store
+venv/
+*.egg-info/
+dist/
+build/
+.local/
